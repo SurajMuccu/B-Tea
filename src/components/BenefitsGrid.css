@@ -1,0 +1,87 @@
+.benefits-section {
+  padding: 90px 20px;
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+}
+
+.benefits-title {
+  font-size: 38px;
+  font-weight: 800;
+  color: #0d1b2a;
+}
+
+.benefits-subtitle {
+  margin-top: 12px;
+  font-size: 17px;
+  color: #64748b;
+  max-width: 720px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+}
+
+/* grid layout */
+.benefits-grid {
+  display: grid;
+  gap: 26px;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  margin-top: 48px;
+}
+
+/* card styling */
+.benefit-card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 28px 22px 32px;
+  box-shadow: 0 6px 26px rgba(0,0,0,0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  text-align: center;
+}
+
+.benefit-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 36px rgba(0,0,0,0.12);
+}
+
+/* benefit icon image */
+.benefit-icon {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+  margin: 0 auto 18px auto;
+  display: block;
+}
+
+/* titles and text */
+.benefit-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #0d1b2a;
+}
+
+.benefit-text {
+  margin-top: 10px;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #475569;
+}
+
+/* fade animation for scroll observer */
+.fade-up {
+  opacity: 0;
+  transform: translateY(40px);
+}
+
+.fade-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+  transition: all 0.9s ease;
+}
+
+/* responsive */
+@media (max-width: 768px) {
+  .benefits-title {
+    font-size: 32px;
+  }
+}

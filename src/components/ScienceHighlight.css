@@ -1,0 +1,47 @@
+.science-section {
+  padding: 80px 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.science-title {
+  font-size: 38px;
+  font-weight: 800;
+  text-align: center;
+  color: #0d1b2a;
+}
+
+.science-subtitle {
+  font-size: 17px;
+  color: #64748b;
+  text-align: center;
+  max-width: 720px;
+  margin: 12px auto 40px;
+}
+
+.science-grid {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.science-card {
+  background: #ffffff;
+  padding: 26px;
+  border-radius: 18px;
+  box-shadow: 0 6px 24px rgba(0,0,0,0.08);
+  text-align: left;
+}
+
+.science-card h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #0d1b2a;
+}
+
+.science-card p {
+  margin-top: 8px;
+  font-size: 15px;
+  color: #475569;
+  line-height: 1.5;
+}
