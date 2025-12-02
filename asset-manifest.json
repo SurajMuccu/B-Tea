@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/B-Tea/static/css/main.de2d92f4.css",
+    "main.js": "/B-Tea/static/js/main.fd3b005c.js",
+    "index.html": "/B-Tea/index.html",
+    "main.de2d92f4.css.map": "/B-Tea/static/css/main.de2d92f4.css.map",
+    "main.fd3b005c.js.map": "/B-Tea/static/js/main.fd3b005c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.de2d92f4.css",
+    "static/js/main.fd3b005c.js"
+  ]
+}
